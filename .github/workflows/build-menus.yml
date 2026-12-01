@@ -1,0 +1,86 @@
+name: Build menus
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "inbox/**"
+      - "swaps.csv"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build-menus
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pdfplumber
+
+      - name: Build feeds
+        id: build
+        run: python3 -I scripts/build.py --summary "$RUNNER_TEMP/summary.md"
+
+      - name: Save results
+        run: |
+          git config user.name "menus-bot"
+          git config user.email "menus-bot@users.noreply.github.com"
+          git add -A data public archive inbox
+          if ! git diff --cached --quiet; then
+            git commit -m "Menus built"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Show summary
+        run: cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Tell Cedric it worked
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTIFY_USER: ${{ vars.NOTIFY_USER }}
+        run: |
+          args=(--title "Menus updated" --body-file "$RUNNER_TEMP/summary.md")
+          if [ -n "$NOTIFY_USER" ]; then args+=(--assignee "$NOTIFY_USER"); fi
+          gh issue create "${args[@]}"
+
+      - name: Tell Cedric it failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTIFY_USER: ${{ vars.NOTIFY_USER }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          { echo "The menu build stopped. The old calendars are still live."; echo; echo "Run: $RUN_URL"; echo;
+            cat "$RUNNER_TEMP/summary.md" 2>/dev/null || true; } > "$RUNNER_TEMP/fail.md"
+          args=(--title "Menu build FAILED" --body-file "$RUNNER_TEMP/fail.md")
+          if [ -n "$NOTIFY_USER" ]; then args+=(--assignee "$NOTIFY_USER"); fi
+          gh issue create "${args[@]}"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
