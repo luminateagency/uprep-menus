@@ -1,0 +1,284 @@
+[
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-02",
+  "entree": "Beef Meatballs & Gravy with WW Dinner Roll",
+  "options": [],
+  "sides": [
+   "Savory Carrots Coins",
+   "Fresh Banana",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-03",
+  "entree": "Pull Apart Pepperoni Pizza",
+  "options": [],
+  "sides": [
+   "Fresh Broccoli & Ranch Dressing",
+   "Fresh Pineapple Chunks",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-04",
+  "entree": "Cheesy Taco Pasta",
+  "options": [],
+  "sides": [
+   "Seasoned Corn",
+   "Fruit mix",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-07",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-08",
+  "entree": "Classic Cheeseburger on WW Bun",
+  "options": [],
+  "sides": [
+   "Potato Wedges",
+   "Diced Peaches",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-09",
+  "entree": "BBQ Drumstick w/ WG Roll",
+  "options": [],
+  "sides": [
+   "Seasoned Green Beans",
+   "Fresh Banana",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-10",
+  "entree": "Pull Apart Pepperoni Pizza",
+  "options": [],
+  "sides": [
+   "Baby Carrots w/Ranch",
+   "Fresh Cantaloupe",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-25",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy Holidays!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-28",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-29",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-30",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-31",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy New Years Eve!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-01",
+  "entree": "Beef Sloppy Joe on WG Bun",
+  "options": [],
+  "sides": [
+   "Baked Beans",
+   "Diced Pears",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-14",
+  "entree": "Honey Mustard Chicken Wrap",
+  "options": [],
+  "sides": [
+   "Seasoned Green Beans",
+   "Fresh Gala Apple",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-15",
+  "entree": "BBQ Beef Rib Patty on WG Bun",
+  "options": [],
+  "sides": [
+   "Maple Carrot Coins",
+   "Pineapple Tidbits",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-16",
+  "entree": "Chicken in Gravy w/ Dinner Roll",
+  "options": [],
+  "sides": [
+   "Mashed Potato",
+   "Fresh Banana",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-17",
+  "entree": "Pull Apart Pepperoni Pizza",
+  "options": [],
+  "sides": [
+   "Romaine w/ Dressing",
+   "Fresh Honeydew Melon",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-18",
+  "entree": "Beef Soft Taco on WW Tortilla w/ WG Rice",
+  "options": [],
+  "sides": [
+   "Fiesta Taco Black Beans",
+   "Fruit mix",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-21",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-22",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-23",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-24",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPAD Elementary",
+  "meal": "Lunch",
+  "date": "2026-12-11",
+  "entree": "Cheeseburger Mac w/Dinner Roll",
+  "options": [],
+  "sides": [
+   "Seasoned Greens",
+   "Diced Pears",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ }
+]

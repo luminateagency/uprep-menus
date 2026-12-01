@@ -1,0 +1,331 @@
+[
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-02",
+  "entree": "Pull Apart Pepperoni Pizza",
+  "options": [
+   "Cheezy Breadsticks",
+   "Cheese Bosco Sticks",
+   "Salad Bar Meal Turkey"
+  ],
+  "sides": [
+   "Fresh Broccoli & Ranch Dressing",
+   "Fresh Banana",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-03",
+  "entree": "WG Breaded Boneless Wings w/ Dinner Roll",
+  "options": [
+   "Classic Cheeseburger on WW Bun",
+   "Cheese Bosco Sticks",
+   "Salad Bar Meal Chicken"
+  ],
+  "sides": [
+   "Maple Carrot Coins",
+   "Fresh Pineapple Chunks",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-04",
+  "entree": "Cheesy Taco Pasta",
+  "options": [
+   "WG Chicken Nuggets w/ WG Dinner Roll",
+   "Cheese Bosco Sticks"
+  ],
+  "sides": [
+   "Seasoned Corn",
+   "Fruit mix",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-07",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-08",
+  "entree": "Classic Cheeseburger on WW Bun",
+  "options": [
+   "Popcorn Chicken",
+   "Cheese Bosco Sticks",
+   "Salad Bar Meal Turkey Ham"
+  ],
+  "sides": [
+   "Potato Wedges",
+   "Diced Peaches",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-09",
+  "entree": "Pull Apart Pepperoni Pizza",
+  "options": [
+   "Cheezy Breadsticks",
+   "Cheese Bosco Sticks",
+   "Salad Bar Meal Turkey"
+  ],
+  "sides": [
+   "Baby Carrots w/Ranch",
+   "Fresh Banana",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-10",
+  "entree": "Beef Hot Dog on WW Bun",
+  "options": [
+   "WG Chicken Nuggets w/ WG Dinner Roll",
+   "Cheese Bosco Sticks",
+   "Salad Bar Meal Chicken"
+  ],
+  "sides": [
+   "Baked Beans",
+   "Fresh Cantaloupe",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-28",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-29",
+  "entree": "Salad Bar Meal Turkey Ham",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-30",
+  "entree": "Salad Bar Meal Turkey",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-31",
+  "entree": "Salad Bar Meal Chicken",
+  "options": [],
+  "sides": [],
+  "label": "Happy New Years Eve!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-01",
+  "entree": "Cheese Bosco Sticks",
+  "options": [
+   "Salad Bar Meal Turkey Ham",
+   "Turkey Kielbasa on WW Bun"
+  ],
+  "sides": [
+   "Baked Beans",
+   "Diced Pears",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-11",
+  "entree": "WG Chicken Tenders with WG Dinner Roll",
+  "options": [
+   "WG Spicy Chicken Tenders w/Dinner Roll",
+   "Cheese Bosco Sticks"
+  ],
+  "sides": [
+   "Seasoned Greens",
+   "Diced Pears",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-14",
+  "entree": "Cheese Bosco Sticks",
+  "options": [
+   "Beef Meatballs & Gravy with WW Dinner Roll"
+  ],
+  "sides": [
+   "Mashed Potato",
+   "Fresh Gala Apple",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-15",
+  "entree": "BBQ Beef Rib Patty on WG Bun",
+  "options": [
+   "Salad Bar Meal Turkey Ham",
+   "Cheese Bosco Sticks",
+   "Turkey Kielbasa on WW Bun"
+  ],
+  "sides": [
+   "Maple Carrot Coins",
+   "Pineapple Tidbits",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-16",
+  "entree": "Pull Apart Pepperoni Pizza",
+  "options": [
+   "Cheezy Breadsticks",
+   "Cheese Bosco Sticks",
+   "Salad Bar Meal Turkey"
+  ],
+  "sides": [
+   "Romaine w/ Dressing",
+   "Fresh Banana",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-17",
+  "entree": "Honey Mustard Chicken Wrap",
+  "options": [
+   "WG Spicy Chicken Tenders w/Dinner Roll",
+   "Cheese Bosco Sticks",
+   "Beef Hot Dog on WW Bun",
+   "Salad Bar Meal Chicken"
+  ],
+  "sides": [
+   "Seasoned Green Beans",
+   "Fresh Honeydew Melon",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-18",
+  "entree": "Beef Soft Taco on WW Tortilla w/ WG Rice",
+  "options": [
+   "Cheese Bosco Sticks",
+   "WG Chicken Nuggets w/ WG Dinner Roll"
+  ],
+  "sides": [
+   "Fiesta Taco Black Beans",
+   "Fruit mix",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-21",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-22",
+  "entree": "Salad Bar Meal Turkey Ham",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-23",
+  "entree": "Salad Bar Meal Turkey",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-24",
+  "entree": "Salad Bar Meal Chicken",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA High School",
+  "meal": "Lunch",
+  "date": "2026-12-25",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy Holidays!",
+  "no_school": true
+ }
+]

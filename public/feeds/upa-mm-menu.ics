@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Luminate Agency//U Prep Menus//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UPA-MM Menu
+BEGIN:VEVENT
+UID:upa-mm-menu-20261201@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Lunch: Beef Sloppy Joe on WG Bun
+DESCRIPTION:☀️ Breakfast: WG Emoji Waffle\, Fruit Cocktail\, 100% Apple
+  Juice\n🍽️ With lunch: Baked Beans\, Diced Pears\n🌙 After school s
+ upper: Italian Wrap Sandwich\, Craisins\, Pickle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261202@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Lunch: Pull Apart Pepperoni Pizza
+DESCRIPTION:☀️ Breakfast: WG Frosted Cinnamon Poptart\, Fresh Gala Appl
+ e\, 100% Grape Juice Box\n🍽️ With lunch: Fresh Broccoli & Ranch Dress
+ ing\, Fresh Banana\n🌙 After school supper: Turkey and Cheese Croissant\
+ , Broccoli Florets w/ Ranch\, Fresh Fruit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261203@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Lunch: WG Breaded Boneless Wings w/ Dinner Roll
+DESCRIPTION:☀️ Breakfast: French Toast Sticks w/ Syrup\, Cinnamon Apple
+ sauce Cup\, 100% Orange Tangerine Juice\n🍽️ With lunch: Maple Carrot 
+ Coins\, Fresh Pineapple Chunks\n🌙 After school supper: Turkey Ham & Che
+ ese Sandwich\, 100% Veg Juice\, Fruit Crisps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261204@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Lunch: Cheesy Taco Pasta
+DESCRIPTION:☀️ Breakfast: WG Goody Ring\, Fresh Banana\, 100% Apple Jui
+ ce\n🍽️ With lunch: Seasoned Corn\, Fruit mix\n🌙 After school suppe
+ r: Italian Sub\, Pickle spear\, Fresh Apple\, Vegetable Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261207@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261208@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Lunch: Classic Cheeseburger on WW Bun
+DESCRIPTION:☀️ Breakfast: WG Maple Pancake &Turkey on Stick\, Fresh Ora
+ nge\, 100% Apple Juice\n🍽️ With lunch: Potato Wedges\, Diced Peaches\
+ n🌙 After school supper: Turkey Ham and Cheese Wrap\, Applesauce Cup\, B
+ aby Carrots w/ Ranch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261209@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Lunch: Pizza Slice
+DESCRIPTION:☀️ Breakfast: Dannon Nonfat Yogurt\, WG Tiger Bites Grahams
+ \, Fruit mix\, 100% Grape Juice Box\n🍽️ With lunch: Baby Carrots w/Ra
+ nch\, Fresh Banana\n🌙 After school supper: Turkey & Cheese Sandwich\, C
+ arrots w/Ranch\, 100% Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261210@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Lunch: Beef Hot Dog on WW Bun
+DESCRIPTION:☀️ Breakfast: WG Waffle\, Turkey Sausage\, Fresh Banana\, 1
+ 00% Orange Tangerine Juice\n🍽️ With lunch: Baked Beans\, Fresh Cantal
+ oupe\n🌙 After school supper: Italian Croissant\, Baby Carrots w/ Ranch\
+ , Craisins
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261211@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Lunch: WG Chicken Tenders with WG Dinner Roll
+DESCRIPTION:☀️ Breakfast: WG Goody Bun\, Diced Peaches\, 100% Apple Jui
+ ce\n🍽️ With lunch: Seasoned Greens\, Diced Pears\n🌙 After school s
+ upper: Yogurt Cup\, Cheese Stick\, Scooby Grahams\, 100% Vegetable Juice\,
+  Applesauce Cup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261214@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Lunch: Beef Meatballs & Gravy with WW Dinner Roll
+DESCRIPTION:☀️ Breakfast: Cinnamon Toast Crunch Cereal\, WG Tiger Bites
+  Grahams\, Craisins\, 100% Fruit Punch Juice\n🍽️ With lunch: Mashed P
+ otato\, Fresh Gala Apple\n🌙 After school supper: Yogurt Cup\, Cheese St
+ ick\, Scooby Grahams\, 100% Vegetable Juice\, Applesauce Cup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261215@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Lunch: BBQ Beef Rib Patty on WG Bun
+DESCRIPTION:☀️ Breakfast: WG Pancake\, Turkey Sausage\, Mixed Berry App
+ lesauce Cup\, 100% Apple Juice\n🍽️ With lunch: Maple Carrot Coins\, P
+ ineapple Tidbits\n🌙 After school supper: Turkey & Cheese Sandwich\, Car
+ rots w/Ranch\, 100% Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261216@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Lunch: Pull Apart Pepperoni Pizza
+DESCRIPTION:☀️ Breakfast: WG Blueberry Bagel with Cream Cheese\, Fresh 
+ Gala Apple\, 100% Grape Juice Box\n🍽️ With lunch: Romaine w/ Dressing
+ \, Fresh Banana\n🌙 After school supper: Italian Sub\, Pickle spear\, Fr
+ esh Apple\, Vegetable Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261217@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Lunch: Honey Mustard Chicken Wrap
+DESCRIPTION:☀️ Breakfast: WG Emoji Waffle\, Fresh Banana\, 100% Apple J
+ uice\n🍽️ With lunch: Seasoned Green Beans\, Fresh Honeydew Melon\n
+ 🌙 After school supper: Turkey Ham and Cheese Sub\, Fresh Fruit\, Baby C
+ arrots with Ranch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261218@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Lunch: Beef Soft Taco on WW Tortilla w/ WG Rice
+DESCRIPTION:☀️ Breakfast: WG Goody Ring\, Fruit mix\, 100% Apple Juice\
+ n🍽️ With lunch: Texas Ranchero Pinto Beans\, Fruit mix\n🌙 After sc
+ hool supper: Turkey and Cheese Wrap\, Pickle\, 100% Fruit Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261221@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261222@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261223@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261224@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261225@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:No School: Happy Holidays
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261228@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261229@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261230@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upa-mm-menu-20261231@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:No School: Happy New Years Eve
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

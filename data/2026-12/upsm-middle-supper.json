@@ -1,0 +1,304 @@
+[
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-02",
+  "entree": "Bag Lunch",
+  "options": [],
+  "sides": [
+   "Turkey and Cheese Croissant",
+   "Broccoli Florets w/ Ranch",
+   "Fresh Fruit",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-03",
+  "entree": "Dinner Bag",
+  "options": [],
+  "sides": [
+   "Turkey Ham & Cheese Sandwich",
+   "100% Veg Juice",
+   "Fruit Crisps",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-04",
+  "entree": "Dinner Bag",
+  "options": [],
+  "sides": [
+   "Italian Sub",
+   "Pickle spear",
+   "Fresh Apple",
+   "Vegetable Juice",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-07",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-08",
+  "entree": "Bag Lunch",
+  "options": [],
+  "sides": [
+   "Turkey Ham and Cheese Wrap",
+   "Applesauce Cup",
+   "Baby Carrots w/ Ranch",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-09",
+  "entree": "Dinner Bag",
+  "options": [],
+  "sides": [
+   "Turkey & Cheese Sandwich",
+   "Carrots w/Ranch",
+   "100% Juice",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-10",
+  "entree": "Dinner Bag",
+  "options": [],
+  "sides": [
+   "Italian Croissant",
+   "Baby Carrots w/ Ranch",
+   "Craisins",
+   "1% White or 1% Chocolate",
+   "Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-25",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy Holidays!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-28",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-29",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-30",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-31",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy New Years Eve!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-01",
+  "entree": "Bag Lunch",
+  "options": [],
+  "sides": [
+   "Italian Wrap Sandwich",
+   "Craisins",
+   "Pickle",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-14",
+  "entree": "Bag Lunch",
+  "options": [],
+  "sides": [
+   "Yogurt Cup",
+   "Cheese Stick",
+   "Scooby Grahams",
+   "100% Vegetable Juice",
+   "Applesauce Cup",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-15",
+  "entree": "Dinner Bag",
+  "options": [],
+  "sides": [
+   "Turkey & Cheese Sandwich",
+   "Carrots w/Ranch",
+   "100% Juice",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-16",
+  "entree": "Dinner Bag",
+  "options": [],
+  "sides": [
+   "Italian Sub",
+   "Pickle spear",
+   "Fresh Apple",
+   "Vegetable Juice",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-17",
+  "entree": "Bag Lunch",
+  "options": [],
+  "sides": [
+   "Turkey Ham and Cheese Sub",
+   "Fresh Fruit",
+   "Baby Carrots with Ranch",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-18",
+  "entree": "Bag Lunch",
+  "options": [],
+  "sides": [
+   "Turkey and Cheese Wrap",
+   "Pickle",
+   "100% Fruit Juice",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-21",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-22",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-23",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-24",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM Middle School",
+  "meal": "Dinner",
+  "date": "2026-12-11",
+  "entree": "Bag Lunch",
+  "options": [],
+  "sides": [
+   "Yogurt Cup",
+   "Cheese Stick",
+   "Scooby Grahams",
+   "100% Vegetable Juice",
+   "Applesauce Cup",
+   "1% White or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ }
+]

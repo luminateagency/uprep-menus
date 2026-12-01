@@ -1,0 +1,288 @@
+[
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-02",
+  "entree": "WG Bagel w/Cream cheese",
+  "options": [],
+  "sides": [
+   "Fresh Gala Apple",
+   "100% Grape Juice Box",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-03",
+  "entree": "French Toast Sticks w/ Syrup",
+  "options": [],
+  "sides": [
+   "Cinnamon Applesauce Cup",
+   "100% Orange Tangerine Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-04",
+  "entree": "WG Goody Ring",
+  "options": [],
+  "sides": [
+   "Fresh Banana",
+   "100% Apple Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-07",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-08",
+  "entree": "WG Maple Pancake &Turkey on Stick",
+  "options": [],
+  "sides": [
+   "Fresh Orange",
+   "100% Apple Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-09",
+  "entree": "Dannon Nonfat Yogurt",
+  "options": [],
+  "sides": [
+   "WG Tiger Bites Grahams",
+   "Fruit mix",
+   "100% Grape Juice Box",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-10",
+  "entree": "WG Waffle",
+  "options": [],
+  "sides": [
+   "Turkey Sausage",
+   "Fresh Banana",
+   "100% Orange Tangerine Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-25",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy Holidays!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-28",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-29",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-30",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-31",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy New Years Eve!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-01",
+  "entree": "WG Emoji Waffle",
+  "options": [],
+  "sides": [
+   "Fruit Cocktail",
+   "100% Apple Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-14",
+  "entree": "Cinnamon Toast Crunch Cereal",
+  "options": [],
+  "sides": [
+   "WG Tiger Bites Grahams",
+   "Craisins",
+   "100% Fruit Punch Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-15",
+  "entree": "WG Pancake",
+  "options": [],
+  "sides": [
+   "Turkey Sausage",
+   "Mixed Berry Applesauce Cup",
+   "100% Apple Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-16",
+  "entree": "WG Blueberry Bagel with Cream Cheese",
+  "options": [],
+  "sides": [
+   "Fresh Gala Apple",
+   "100% Grape Juice Box",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-17",
+  "entree": "WG Emoji Waffle",
+  "options": [],
+  "sides": [
+   "Fresh Banana",
+   "100% Apple Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-18",
+  "entree": "WG Goody Ring",
+  "options": [],
+  "sides": [
+   "Fruit mix",
+   "100% Apple Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-21",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-22",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-23",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-24",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPA Ellen Thompson Elementary",
+  "meal": "Breakfast",
+  "date": "2026-12-11",
+  "entree": "WG Goody Bun",
+  "options": [],
+  "sides": [
+   "Diced Peaches",
+   "100% Apple Juice",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ }
+]

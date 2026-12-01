@@ -1,0 +1,266 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Luminate Agency//U Prep Menus//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UPSM Middle Menu
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261201@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Lunch: Beef Sloppy Joe on WG Bun
+DESCRIPTION:☀️ Breakfast: WG Emoji Waffle\, 100% Apple Juice\, Craisins
+ \n🍽️ With lunch: Baked Beans\, Fresh Orange\n➕ Other lunch choices:
+  Cheese Bosco Sticks\, Turkey Kielbasa on WW Bun\n🌙 After school supper
+ : Italian Wrap Sandwich\, Craisins\, Pickle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261202@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Lunch: Beef Meatballs & Gravy with WW Dinner Roll
+DESCRIPTION:☀️ Breakfast: WG Bagel w/Cream cheese or WG Frosted Cinnamo
+ n Poptart\, Fresh Gala Apple\, 100% Grape Juice Box\n🍽️ With lunch: S
+ avory Carrots Coins\, Fresh Banana\n➕ Other lunch choices: Cheese Bosco 
+ Sticks\, Popcorn Chicken\n🌙 After school supper: Turkey and Cheese Croi
+ ssant\, Broccoli Florets w/ Ranch\, Fresh Fruit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261203@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Lunch: Pull Apart Pepperoni Pizza
+DESCRIPTION:☀️ Breakfast: French Toast Sticks w/ Syrup\, 100% Orange Ta
+ ngerine Juice\, Cinnamon Applesauce Cup\n🍽️ With lunch: Fresh Broccol
+ i & Ranch Dressing\, Fresh Apple\n➕ Other lunch choices: Cheese Bosco St
+ icks\, Cheezy Breadsticks\n🌙 After school supper: Turkey Ham & Cheese S
+ andwich\, 100% Veg Juice\, Fruit Crisps
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261204@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Lunch: Cheesy Taco Pasta
+DESCRIPTION:☀️ Breakfast: WG Goody Ring or Honey Wheat Bagel with Cream
+  Cheese\, 100% Apple Juice\, Cinnamon Applesauce Cup\n🍽️ With lunch: 
+ Seasoned Corn\, Fresh Banana\n➕ Other lunch choices: Cheese Bosco Sticks
+ \, WG Chicken Nuggets w/ WG Dinner Roll\n🌙 After school supper: Italian
+  Sub\, Pickle spear\, Fresh Apple\, Vegetable Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261207@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261208@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Lunch: Classic Cheeseburger on WW Bun
+DESCRIPTION:☀️ Breakfast: WG Maple Pancake &Turkey on Stick\, 100% Appl
+ e Juice\, Fresh Orange\n🍽️ With lunch: Potato Wedges\, Fresh Gala App
+ le\n➕ Other lunch choices: Cheese Bosco Sticks\, Popcorn Chicken\n🌙 A
+ fter school supper: Turkey Ham and Cheese Wrap\, Applesauce Cup\, Baby Car
+ rots w/ Ranch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261209@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Lunch: BBQ Drumstick w/ WG Roll
+DESCRIPTION:☀️ Breakfast: Dannon Nonfat Yogurt or Cinnamon Chex Cereal\
+ , WG Tiger Bites Grahams\, Strawberry Apple Fruit Crisps\, 100% Grape Juic
+ e Box\n🍽️ With lunch: Seasoned Green Beans\, Fresh Banana\n➕ Other 
+ lunch choices: Cheese Bosco Sticks\, Beef Sloppy Joe on WG Bun\n🌙 After
+  school supper: Turkey & Cheese Sandwich\, Carrots w/Ranch\, 100% Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261210@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Lunch: Pull Apart Pepperoni Pizza
+DESCRIPTION:☀️ Breakfast: WG Waffle\, Turkey Sausage\, Fresh Banana\, 1
+ 00% Orange Tangerine Juice\n🍽️ With lunch: Baby Carrots w/Ranch\, Who
+ le Pear\n➕ Other lunch choices: Cheese Bosco Sticks\, Cheezy Breadsticks
+ \n🌙 After school supper: Italian Croissant\, Baby Carrots w/ Ranch\, Cr
+ aisins
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261211@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Lunch: Cheeseburger Mac w/Dinner Roll
+DESCRIPTION:☀️ Breakfast: WG Goody Bun or Honey Wheat Bagel with Cream 
+ Cheese\, Fresh Banana\, 100% Apple Juice\n🍽️ With lunch: Seasoned Gre
+ ens\, Fresh Orange\n➕ Other lunch choices: Cheese Bosco Sticks\, WG Chic
+ ken Tenders with WG Dinner Roll\, WG Spicy Chicken Tenders w/Dinner Roll\n
+ 🌙 After school supper: Yogurt Cup\, Cheese Stick\, Scooby Grahams\, 100
+ % Vegetable Juice\, Applesauce Cup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261214@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Lunch: Honey Mustard Chicken Wrap
+DESCRIPTION:☀️ Breakfast: Cinnamon Toast Crunch Cereal or Apple Cinnamo
+ n Nutri-grain Bar\, WG Animal Crackers\, 100% Fruit Punch Juice\, Craisins
+ \n🍽️ With lunch: Seasoned Green Beans\, Fresh Gala Apple\n➕ Other l
+ unch choices: Cheese Bosco Sticks\, WG Spicy Chicken Tenders w/Dinner Roll
+ \, Beef Hot Dog on WW Bun\n🌙 After school supper: Yogurt Cup\, Cheese S
+ tick\, Scooby Grahams\, 100% Vegetable Juice\, Applesauce Cup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261215@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Lunch: BBQ Beef Rib Patty on WG Bun
+DESCRIPTION:☀️ Breakfast: WG Pancake\, Turkey Sausage\, 100% Apple Juic
+ e\, Mixed Berry Applesauce Cup\n🍽️ With lunch: Maple Carrot Coins\, C
+ raisins\n➕ Other lunch choices: Cheese Bosco Sticks\, Turkey Kielbasa on
+  WW Bun\n🌙 After school supper: Turkey & Cheese Sandwich\, Carrots w/Ra
+ nch\, 100% Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261216@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Lunch: Chicken in Gravy w/ Dinner Roll
+DESCRIPTION:☀️ Breakfast: WG Blueberry Bagel with Cream Cheese or WG Fr
+ osted Fudge Poptart\, Fresh Gala Apple\, 100% Grape Juice Box\n🍽️ Wit
+ h lunch: Mashed Potato\, Fresh Banana\n➕ Other lunch choices: Cheese Bos
+ co Sticks\, Beef Meatballs & Gravy with WW Dinner Roll\n🌙 After school 
+ supper: Italian Sub\, Pickle spear\, Fresh Apple\, Vegetable Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261217@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Lunch: Pull Apart Pepperoni Pizza
+DESCRIPTION:☀️ Breakfast: WG Emoji Waffle\, Fresh Banana\, 100% Apple J
+ uice\n🍽️ With lunch: Romaine w/ Dressing\, Fresh Clementine\n➕ Othe
+ r lunch choices: Cheese Bosco Sticks\, Cheezy Breadsticks\n🌙 After scho
+ ol supper: Turkey Ham and Cheese Sub\, Fresh Fruit\, Baby Carrots with Ran
+ ch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261218@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Lunch: Beef Soft Taco on WW Tortilla w/ WG Rice
+DESCRIPTION:☀️ Breakfast: WG Goody Ring or Honey Wheat Bagel with Cream
+  Cheese\, 100% Apple Juice\, Craisins\n🍽️ With lunch: Fiesta Taco Bla
+ ck Beans\, Fresh Banana\n➕ Other lunch choices: Cheese Bosco Sticks\, WG
+  Chicken Nuggets w/ WG Dinner Roll\n🌙 After school supper: Turkey and C
+ heese Wrap\, Pickle\, 100% Fruit Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261221@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261222@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261223@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261224@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261225@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:No School: Happy Holidays
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261228@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261229@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261230@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:No School
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upsm-middle-menu-20261231@uprepschools.com
+DTSTAMP:20261201T203128Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:No School: Happy New Years Eve
+DESCRIPTION:No school today. No meals served.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

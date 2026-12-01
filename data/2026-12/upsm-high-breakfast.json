@@ -1,0 +1,312 @@
+[
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-02",
+  "entree": "WG Bagel w/Cream cheese",
+  "options": [
+   "WG Frosted Cinnamon Poptart"
+  ],
+  "sides": [
+   "Fresh Gala Apple",
+   "100% Grape Juice Box",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-03",
+  "entree": "Breakfast Pizza with Turkey Sausage",
+  "options": [
+   "Apple Frudel"
+  ],
+  "sides": [
+   "100% Apple Juice",
+   "Fresh Banana",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-04",
+  "entree": "WG Goody Ring",
+  "options": [
+   "Honey Wheat Bagel with Cream Cheese"
+  ],
+  "sides": [
+   "100% Apple Juice",
+   "Cinnamon Applesauce Cup",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-07",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-08",
+  "entree": "IW Waffle Buttery Maple",
+  "options": [
+   "Mini Cinnis"
+  ],
+  "sides": [
+   "100% Orange-Tangerine Juice",
+   "Mixed Berry Applesauce Cup",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-09",
+  "entree": "Dannon Nonfat Yogurt",
+  "options": [
+   "Cinnamon Chex Cereal"
+  ],
+  "sides": [
+   "WG Tiger Bites Grahams",
+   "100% Grape Juice Box",
+   "Fruit mix",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-10",
+  "entree": "Cherry Frudel",
+  "options": [
+   "Confetti Waffle"
+  ],
+  "sides": [
+   "100% Apple Juice",
+   "Fresh Banana",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-28",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-29",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-30",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-31",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy New Years Eve!",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-01",
+  "entree": "Mini French Toast Chocolate Chip",
+  "options": [
+   "Mini Cinnis"
+  ],
+  "sides": [
+   "100% Orange-Tangerine Juice",
+   "Fresh Orange",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-11",
+  "entree": "WG Goody Bun",
+  "options": [
+   "Honey Wheat Bagel with Cream Cheese"
+  ],
+  "sides": [
+   "100% Apple Juice",
+   "Diced Peaches",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-14",
+  "entree": "Cinnamon Toast Crunch Cereal",
+  "options": [
+   "Apple Cinnamon Nutri-grain Bar"
+  ],
+  "sides": [
+   "WG Animal Crackers",
+   "100% Fruit Punch Juice",
+   "Craisins",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-15",
+  "entree": "IW Mini French Toast",
+  "options": [
+   "Chocolate Filled Crescent"
+  ],
+  "sides": [
+   "100% Apple Juice",
+   "Craisins",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-16",
+  "entree": "WG Blueberry Bagel with Cream Cheese",
+  "options": [
+   "WG Frosted Fudge Poptart"
+  ],
+  "sides": [
+   "Fresh Gala Apple",
+   "100% Grape Juice Box",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-17",
+  "entree": "IW Mini Maple Pancakes",
+  "options": [
+   "Mini Bagels with Cinnamon Cream Cheese"
+  ],
+  "sides": [
+   "100% Apple Juice",
+   "Fresh Banana",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-18",
+  "entree": "WG Goody Ring",
+  "options": [
+   "Honey Wheat Bagel with Cream Cheese"
+  ],
+  "sides": [
+   "100% Apple Juice",
+   "Fruit mix",
+   "1% White Milk or 1% Chocolate Milk"
+  ],
+  "label": "",
+  "no_school": false
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-21",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-22",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-23",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-24",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "",
+  "no_school": true
+ },
+ {
+  "school": "Menu: UPSM High School",
+  "meal": "Breakfast",
+  "date": "2026-12-25",
+  "entree": "",
+  "options": [],
+  "sides": [],
+  "label": "Happy Holidays!",
+  "no_school": true
+ }
+]
